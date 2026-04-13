@@ -1,0 +1,7 @@
+name = input("enter your name here: ")
+age = input("enter your age: ")
+gender = input("enter your gender: ")
+print(f"Your name is {name}",end=", ")
+print(f"your age is {age}",end=" and ")
+print(f"your gender is {gender}")
+print("your name is "+name+" your age is "+age+" and your gender is "+gender)
